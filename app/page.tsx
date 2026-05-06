@@ -1,9 +1,17 @@
 export default function Home() {
   return (
-    <main style={{ width: '100vw', height: '100vh', margin: 0, padding: 0, overflow: 'hidden' }}>
-      <iframe 
-        src="/Diz.pdf" 
-        style={{ width: '100%', height: '100%', border: 'none' }} 
+    <main
+      style={{
+        width: "100vw",
+        height: "100vh",
+        margin: 0,
+        padding: 0,
+        overflow: "hidden",
+      }}
+    >
+      <iframe
+        src="/pdf.pdf"
+        style={{ width: "100%", height: "100%", border: "none" }}
         title="PDF Viewer"
       />
     </main>
